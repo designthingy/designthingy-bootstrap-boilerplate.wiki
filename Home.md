@@ -19,7 +19,7 @@ A painless front-end bootstrap boilerplate by DesignThingy for building fast, ro
 
 ### Support
 
-For personal support requests with DesignThingy Bootstrap Boilerplate please mail us at [connect@designthingy.co](mailto:connect@designthingy.co).
+For personal support requests on DesignThingy Bootstrap Boilerplate, please mail us at connect[at]designthingy[.]co.
 
 Please check the respective repository/website for support regarding the code in
   [`jQuery`](https://github.com/jquery/jquery/),
