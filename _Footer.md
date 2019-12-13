@@ -1,0 +1,1 @@
+Copyright [current year]. All rights reserved.
