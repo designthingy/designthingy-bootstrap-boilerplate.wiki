@@ -1,0 +1,1 @@
+Add all your JS, IMAGES, SCSS (style.scss and bootstrap-override.scss are required), SVG and HTML files in the `src` folder and you will get the output in `build` folder.
