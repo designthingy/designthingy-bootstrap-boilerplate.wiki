@@ -1,0 +1,1 @@
+To generate SVG sprite, add all your svg icons or artworks in a `src\svg` folder. You will see a `svg-sprite.svg` in `build\assets\svg` folder.
